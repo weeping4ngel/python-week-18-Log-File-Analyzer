@@ -1,0 +1,9 @@
+LOG ANALYSIS REPORT
+===================
+
+INFO: 2
+WARNING: 1
+ERROR: 2
+
+Most common error (2 times):
+Database connection failed
